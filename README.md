@@ -1,8 +1,4 @@
-<p align="center">
-  <img src="https-your-path-here/asteroid-sprint-banner.png" alt="Asteroid Sprint Banner" width="800"/>
-</p>
-
-<h1 align="center">Asteroid Sprint</h1>
+<h1 align="center">Asteroid HAND_TRAKING</h1>
 
 <p align="center">
   <strong>Navigate a deadly asteroid field using only your hands!</strong>
@@ -10,14 +6,7 @@
   A unique, controller-free gaming experience powered by computer vision and keypoint detection.
 </p>
 
-<p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-GPL_3.0-blue.svg" alt="License"></a>
-  <img src="https://img.shields.io/badge/Python-3.9+-brightgreen.svg" alt="Python Version">
-  <img src="https://img.shields.io/badge/Built_with-PygameCE-orange.svg" alt="PygameCE">
-  <img src="https://img.shields.io/badge/Controls-Hand_Gestures-informational.svg" alt="Hand Gestures">
-</p>
-
-> **Proudly showcased at the Moroccan Gaming Expo!** This project was developed by the **Computer Science Club** at **Moulay Ismail University** to demonstrate the future of interactive, AI-driven entertainment.
+**Proudly showcased at the Moroccan Gaming Expo!** This project was developed by the **Computer Science Club** at **Moulay Ismail University** to demonstrate the future of interactive, AI-driven entertainment.
 
 <br>
 
